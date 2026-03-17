@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Outfit:wght@400;500;700&display=swap');
+
+:root {
+  --bg-1: #f6f8fb;
+  --bg-2: #dde7f4;
+  --panel: #ffffff;
+  --ink: #122038;
+  --muted: #4c5a74;
+  --line: #c9d5e7;
+  --primary: #ff6b00;
+  --primary-strong: #d65300;
+  --danger: #c62828;
+  --chip: #eef4ff;
+}
+
+.app-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.hero {
+  background: radial-gradient(circle at 10% 10%, #ffffff 5%, #f1f6ff 55%, #e3ecfa 100%);
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 12px 24px rgba(18, 32, 56, 0.08);
+}
+
+.eyebrow {
+  font-family: 'Archivo', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--primary-strong);
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.hero h1 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--ink);
+  margin: 0.35rem 0;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 70ch;
+  margin: 0;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  padding: 1rem;
+  box-shadow: 0 10px 20px rgba(18, 32, 56, 0.05);
+}
+
+.report-panel {
+  margin-top: 1rem;
+}
+
+.student-card {
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.student-header h2,
+.report-panel h2,
+.report-panel h3 {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  color: var(--ink);
+}
+
+.grid {
+  margin-top: 0.9rem;
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grades-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-family: 'Archivo', sans-serif;
+}
+
+input {
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  padding: 0.6rem 0.7rem;
+  font-size: 0.96rem;
+  font-family: 'Outfit', sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+
+input:focus {
+  outline: 2px solid #ffbe8f;
+  border-color: var(--primary);
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  cursor: pointer;
+  font-family: 'Archivo', sans-serif;
+  font-weight: 700;
+}
+
+.primary-btn {
+  background: var(--primary);
+  color: #fff;
+}
+
+.primary-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.secondary-btn {
+  background: #edf4ff;
+  color: #23406f;
+}
+
+.remove-btn {
+  background: #ffe7e4;
+  color: #8f2218;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 0.8rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 420px;
+}
+
+th,
+td {
+  padding: 0.65rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+th {
+  color: var(--ink);
+  font-family: 'Archivo', sans-serif;
+}
+
+.chips {
+  margin-top: 1rem;
+}
+
+.chip {
+  display: inline-block;
+  background: var(--chip);
+  border: 1px solid #cfdbef;
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  margin: 0.4rem 0.35rem 0 0;
+  font-size: 0.88rem;
+  color: #20375f;
+}
+
+.class-average {
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--ink);
+  font-family: 'Archivo', sans-serif;
+}
+
+.lists {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1rem;
+  color: var(--muted);
+}
+
+.error-box {
+  margin-top: 1rem;
+  border: 1px solid #ffc3bd;
+  background: #fff1ef;
+  border-radius: 0.7rem;
+  padding: 0.7rem;
+  color: var(--danger);
+  font-family: 'Archivo', sans-serif;
+}
+
+@media (max-width: 900px) {
+  .grades-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lists {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
